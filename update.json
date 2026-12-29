@@ -1,9 +1,13 @@
 {
-  "homepage": "This mod is no longer being updated and published.",
+  "homepage": "https://www.curseforge.com/minecraft/mc-mods/nikkorihazard",
   "1.16.5": {
-
+    "1.0.1": "Official release and NikkoriVisitor returned!",
+    "0.6.0": "Blizzarstein returned!",
   },
   "promos": {
-
+    "1.16.5-latest": "1.0.1",
+    "1.16.5-recommended": "1.0.1"
+    "1.16.5-latest": "0.6.0",
+    "1.16.5-recommended": "0.6.0"
   }
 }
